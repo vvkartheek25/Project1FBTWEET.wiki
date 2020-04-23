@@ -1,6 +1,7 @@
 
 ## Git Hub Screenshot 
-![image](https://user-images.githubusercontent.com/39694510/80128531-a88b5880-854a-11ea-8a51-cc631bcbc1a0.png)
+![image](https://user-images.githubusercontent.com/39694510/80129204-98c04400-854b-11ea-9679-4711a5da59b1.png)
+
 ## GitHub Commit Screenshot
 ![image](https://user-images.githubusercontent.com/39694510/80128647-d2447f80-854a-11ea-825a-5568efaab7a9.png)
 
