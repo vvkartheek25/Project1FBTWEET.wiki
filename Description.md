@@ -5,8 +5,7 @@
 ## GitHub Commit Screenshot
 ![image](https://user-images.githubusercontent.com/39694510/80128647-d2447f80-854a-11ea-825a-5568efaab7a9.png)
 
-##Bitbucket Screenshot
-
+## Bitbucket Screenshot
 ![](https://user-images.githubusercontent.com/55904811/80131429-146fc000-854f-11ea-9597-476b46926dbe.png)
 
 ## Bitbucket Commit Screenshot
